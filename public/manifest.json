@@ -1,0 +1,47 @@
+{
+  "name": "Fake Detection Identifier",
+  "short_name": "FakeDetect",
+  "description": "AI-powered fake content detection with 99% accuracy",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "any",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity", "security"],
+  "screenshots": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Analyze Content",
+      "short_name": "Analyze",
+      "description": "Start analyzing content for authenticity",
+      "url": "/",
+      "icons": [
+        {
+          "src": "/app-icon.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

@@ -8,10 +8,17 @@ import Home from "@/pages/home";
 import SignIn from "@/pages/sign-in";
 import SignUp from "@/pages/sign-up";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { InstallPrompt } from "@/components/pwa/install-prompt";
+import { UpdateNotification } from "@/components/pwa/update-notification";
+import { OfflineIndicator } from "@/components/pwa/offline-indicator";
 
 export function App() {
   return (
     <BrowserRouter>
+      <InstallPrompt />
+      <UpdateNotification />
+      <OfflineIndicator />
+      
       <Routes>
         <Route path="/" element={<Home />} />
 
