@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
-    "ogImage": "/og-image.png",
+    "name": "Fake Detection Identifier",
+    "tagline": "AI-Powered Authenticity Verification",
+    "description": "Advanced fake detection system using AI to analyze images, videos, text, and URLs with 99% accuracy. Protect yourself from misinformation and deepfakes.",
+    "ogImage": "/shield-icon.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "contact@fakedetection.com",
+      "company": "Fake Detection Identifier",
       "address": ""
     },
     "legal": {
